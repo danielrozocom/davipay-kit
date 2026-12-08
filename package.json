@@ -1,0 +1,33 @@
+{
+  "name": "@danielrozo/davipay-kit",
+  "version": "0.1.0",
+  "description": "Cliente mínimo para Davipay/ePayco: login, sesiones de pago, detalle y validación de transacciones.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Daniel Rozo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielrozocom/davipay-kit.git"
+  },
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "davipay",
+    "epayco",
+    "payments",
+    "checkout",
+    "colombia"
+  ]
+}
