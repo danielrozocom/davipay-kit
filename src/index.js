@@ -57,7 +57,8 @@ export function paymentMethodLabel(code) {
 export function normalizeDavipayStatus(value) {
   const status = String(value ?? "").toLowerCase();
   if (/acept|aprob|success|approved|completed/.test(status)) return "approved";
-  if (/rechaz|declin|fail|cancel/.test(status)) return "rejected";
+  if (/cancel/.test(status)) return "cancelled";
+  if (/rechaz|declin|fail|error/.test(status)) return "rejected";
   if (/pend|processing|en proceso/.test(status)) return "pending";
   return "unknown";
 }

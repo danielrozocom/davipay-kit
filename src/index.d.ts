@@ -36,6 +36,6 @@ export declare function paymentMethodLabel(code?: string | null): string;
 
 export declare function normalizeDavipayStatus(
   value?: string | null,
-): "approved" | "rejected" | "pending" | "unknown";
+): "approved" | "rejected" | "cancelled" | "pending" | "unknown";
 
 export declare function createDavipayClient(options: DavipayClientOptions): DavipayClient;
